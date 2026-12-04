@@ -1,4 +1,8 @@
 .DS_Store
 
+# Hugo build cache
+resources/_gen/
+.hugo_build.lock
+
 # Design docs and notes — local only, not committed
 docs/
