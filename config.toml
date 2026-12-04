@@ -24,6 +24,7 @@ contentTypeName = "blog"
 showMenuItems = 5
 fullWidthTheme = false
 centerTheme = false
+readMore = "Read more"
 
 # Banner text in the header.
 [params.Logo]
