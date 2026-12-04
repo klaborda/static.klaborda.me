@@ -1,4 +1,4 @@
-<feed xmlns="http://www.w3.org/2005/Atom"{{ with site.Language.LanguageCode }} xml:lang="{{ . }}"{{ end }}>
+<feed xmlns="http://www.w3.org/2005/Atom"{{ with site.Language.Locale }} xml:lang="{{ . }}"{{ end }}>
   <title>{{ site.Title }}</title>
   {{ with site.Params.description }}<subtitle>{{ . | plainify }}</subtitle>{{ end }}
   <link href="{{ .Permalink }}" rel="self"/>

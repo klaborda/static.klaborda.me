@@ -1,8 +1,9 @@
 baseURL = "https://klaborda.me"
 locale = "en-us"
 title = "klaborda.me"
-theme = "PaperMod"
+theme = "Terminal"
 
+# Atom feed at /atom.xml
 [mediaTypes."application/atom+xml"]
 suffixes = ["xml"]
 
@@ -13,26 +14,20 @@ home = ["HTML", "Atom"]
 mediaType = "application/atom+xml"
 baseName = "atom"
 
+# Required for Terminal's custom Chroma syntax highlighting.
+[markup.highlight]
+noClasses = false
+
 [params]
 description = "The personal blog/webpage for Kevin Laborda."
-defaultTheme = "auto"
-mainSections = ["blog"]
+contentTypeName = "blog"
+showMenuItems = 2
+fullWidthTheme = false
+centerTheme = false
 
-[params.homeInfoParams]
-title = "klaborda.me"
-content = "The personal blog/webpage for Kevin Laborda."
-
-[[params.socialIcons]]
-name = "email"
-url = "mailto:klaborda@gmail.com"
-
-[[params.socialIcons]]
-name = "github"
-url = "https://github.com/klaborda"
-
-[[params.socialIcons]]
-name = "linkedin"
-url = "https://www.linkedin.com/in/kevin-laborda-4386b71a"
+# Banner text in the header.
+[params.Logo]
+logoText = "klaborda.me"
 
 [[menu.main]]
 name = "Blog"
@@ -43,3 +38,18 @@ weight = 1
 name = "About"
 url = "/about/"
 weight = 2
+
+[[menu.main]]
+name = "Email"
+url = "mailto:klaborda@gmail.com"
+weight = 3
+
+[[menu.main]]
+name = "GitHub"
+url = "https://github.com/klaborda"
+weight = 4
+
+[[menu.main]]
+name = "LinkedIn"
+url = "https://www.linkedin.com/in/kevin-laborda-4386b71a"
+weight = 5
