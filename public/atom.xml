@@ -1,0 +1,55 @@
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en-us">
+  <title>klaborda.me</title>
+  <subtitle>The personal blog/webpage for Kevin Laborda.</subtitle>
+  <link href="https://klaborda.me/" rel="self"/>
+  <link href="https://klaborda.me/"/>
+  <id>https://klaborda.me/</id>
+  <updated>2026-12-03T19:00:15-07:00</updated>
+  
+  <entry>
+    <title>Summer time</title>
+    <link href="https://klaborda.me/blog/summer/"/>
+    <id>https://klaborda.me/blog/summer/</id>
+    <updated>2024-05-31T00:00:00Z</updated>
+    
+    <category term="other"/>
+    
+    <category term="clojure"/>
+    
+    <category term="puppy"/>
+    
+    <content type="html">&lt;h1 id=&#34;summer-time&#34;&gt;Summer time&lt;/h1&gt;
+&lt;p&gt;It is finally starting to warm up in Utah which is great. With June approaching, my wife and I will be getting our first puppy which is exciting!&lt;/p&gt;
+&lt;p&gt;Puppy aside, I am now exploring a new programming language, Clojure, which has been interesting. I do not have a strong love of the JVM (my experience with Sprint Boot has been scarring at times); however, Clojure does seem very interesting. After watching &lt;a href=&#34;https://www.youtube.com/watch?v=cPNkH-7PRTk&#34;&gt;this youtube overview video&lt;/a&gt;, I am at least committed to now learn the syntax.&lt;/p&gt;
+&lt;p&gt;As it stands, I am now following along with &lt;a href=&#34;https://www.braveclojure.com/&#34;&gt;Brave Clojure&lt;/a&gt; to learn more. Time will tell on how that goes!&lt;/p&gt;
+</content>
+  </entry>
+  
+  <entry>
+    <title>Static website setup</title>
+    <link href="https://klaborda.me/blog/static-website-setup/"/>
+    <id>https://klaborda.me/blog/static-website-setup/</id>
+    <updated>2023-12-28T00:00:00Z</updated>
+    
+    <category term="projects"/>
+    
+    <category term="software"/>
+    
+    <content type="html">&lt;p&gt;In a casual switchup, I&amp;rsquo;ve decided to set up a new static webpage. I was going to go with Hugo but&amp;hellip; I pivoted. Zola (Rust) it is!&lt;/p&gt;
+</content>
+  </entry>
+  
+  <entry>
+    <title>December Thoughts</title>
+    <link href="https://klaborda.me/blog/welcome/"/>
+    <id>https://klaborda.me/blog/welcome/</id>
+    <updated>2023-12-28T00:00:00Z</updated>
+    
+    <category term="other"/>
+    
+    <content type="html">&lt;h1 id=&#34;december-thoughts&#34;&gt;December Thoughts&lt;/h1&gt;
+&lt;p&gt;Hey all! Happy December, right! I am switching it up and moving from a React-backed website to a static generated site.&lt;/p&gt;
+</content>
+  </entry>
+  
+</feed>

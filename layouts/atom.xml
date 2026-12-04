@@ -1,0 +1,20 @@
+<feed xmlns="http://www.w3.org/2005/Atom"{{ with site.Language.LanguageCode }} xml:lang="{{ . }}"{{ end }}>
+  <title>{{ site.Title }}</title>
+  {{ with site.Params.description }}<subtitle>{{ . | plainify }}</subtitle>{{ end }}
+  <link href="{{ .Permalink }}" rel="self"/>
+  <link href="{{ site.Home.Permalink }}"/>
+  <id>{{ site.Home.Permalink }}</id>
+  <updated>{{ now.Format "2006-01-02T15:04:05Z07:00" }}</updated>
+  {{ range where (site.RegularPages.ByDate.Reverse) "Type" "in" site.Params.mainSections }}
+  <entry>
+    <title>{{ .Title }}</title>
+    <link href="{{ .Permalink }}"/>
+    <id>{{ .Permalink }}</id>
+    <updated>{{ .Date.Format "2006-01-02T15:04:05Z07:00" }}</updated>
+    {{ range .Params.tags }}
+    <category term="{{ . }}"/>
+    {{ end }}
+    <content type="html">{{ .Content | html }}</content>
+  </entry>
+  {{ end }}
+</feed>

@@ -1,8 +1,6 @@
 +++
 title = "Summer time"
 date = 2024-05-31
-
-[taxonomies]
 tags = ["other","clojure","puppy"]
 +++
 
