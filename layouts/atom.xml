@@ -1,11 +1,13 @@
 <feed xmlns="http://www.w3.org/2005/Atom"{{ with site.Language.Locale }} xml:lang="{{ . }}"{{ end }}>
   <title>{{ site.Title }}</title>
-  {{ with site.Params.description }}<subtitle>{{ . | plainify }}</subtitle>{{ end }}
-  <link href="{{ .Permalink }}" rel="self"/>
-  <link href="{{ site.Home.Permalink }}"/>
+  {{ with (or site.Params.subtitle site.Params.description) }}<subtitle>{{ . | plainify }}</subtitle>{{ end }}
+  {{ with .OutputFormats.Get "Atom" }}
+  <link href="{{ .Permalink }}" rel="self" type="{{ .MediaType.Type }}"/>
+  {{ end }}
+  <link href="{{ site.Home.Permalink }}" rel="alternate" type="text/html"/>
   <id>{{ site.Home.Permalink }}</id>
   <updated>{{ now.Format "2006-01-02T15:04:05Z07:00" }}</updated>
-  {{ range where (site.RegularPages.ByDate.Reverse) "Type" "in" site.Params.mainSections }}
+  {{ range where (site.RegularPages.ByDate.Reverse) "Type" "in" (or site.Params.contentTypeName site.Params.mainSections) }}
   <entry>
     <title>{{ .Title }}</title>
     <link href="{{ .Permalink }}"/>

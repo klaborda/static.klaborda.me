@@ -1,10 +1,12 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en-us">
   <title>klaborda.me</title>
   <subtitle>The personal blog/webpage for Kevin Laborda.</subtitle>
-  <link href="https://klaborda.me/" rel="self"/>
-  <link href="https://klaborda.me/"/>
+  
+  <link href="https://klaborda.me/atom.xml" rel="self" type="application/atom&#43;xml"/>
+  
+  <link href="https://klaborda.me/" rel="alternate" type="text/html"/>
   <id>https://klaborda.me/</id>
-  <updated>2026-12-03T19:15:45-07:00</updated>
+  <updated>2026-12-03T19:19:08-07:00</updated>
   
   <entry>
     <title>Summer time</title>

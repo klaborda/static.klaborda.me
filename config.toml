@@ -20,6 +20,7 @@ noClasses = false
 
 [params]
 description = "The personal blog/webpage for Kevin Laborda."
+subtitle = "The personal blog/webpage for Kevin Laborda."
 contentTypeName = "blog"
 showMenuItems = 5
 fullWidthTheme = false
