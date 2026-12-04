@@ -1,0 +1,9 @@
+[submodule "themes/PaperMod"]
+	path = themes/PaperMod
+	url = https://github.com/adityatelange/hugo-PaperMod.git
+[submodule "themes/Stack"]
+	path = themes/Stack
+	url = https://github.com/CaiJimmy/hugo-theme-stack.git
+[submodule "themes/Terminal"]
+	path = themes/Terminal
+	url = https://github.com/panr/hugo-theme-terminal.git
