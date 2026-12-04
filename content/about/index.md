@@ -2,7 +2,7 @@
 title = "About"
 +++
 
-Hi! My name is Kevin Laborda. I am a 35 year old full-stack developer currently based in Salt Lake City, UT. I enjoy working with a variety of technologies including the following:
+Hi! My name is Kevin Laborda. I am a 38 year old full-stack developer currently based in Salt Lake City, UT. I enjoy working with a variety of technologies including the following:
 
 - React
 - Node.js
