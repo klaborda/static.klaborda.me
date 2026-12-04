@@ -14,5 +14,3 @@ echo "Deploying to klaborda.me:/var/www/klaborda.me/html ..."
 rsync -rltv --omit-dir-times --delete "$@" public/ klaborda.me:/var/www/klaborda.me/html/
 
 echo "Done. https://klaborda.me"
-sleep 2
-curl https://klaborda.me

@@ -10,28 +10,35 @@
 		
 		
 		
-			<lastBuildDate>Fri, 31 May 2024 00:00:00 +0000</lastBuildDate>
+			<lastBuildDate>Fri, 04 Dec 2026 00:00:00 +0000</lastBuildDate>
 		
 			<atom:link href="https://klaborda.me/blog/index.xml" rel="self" type="application/rss+xml" />
 			<item>
+				<title>Moving to Hugo</title>
+				<link>https://klaborda.me/blog/2026-12-04-hugo/</link>
+				<pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+				<guid>https://klaborda.me/blog/2026-12-04-hugo/</guid>
+				<description>&lt;p&gt;I got some motivation to switch up this site a bit after working on some Macbook changes where I moved to Fedora (post will be coming soon)!&lt;/p&gt;&#xA;&lt;p&gt;So&amp;hellip; we&amp;rsquo;re now using Hugo.  I found a new theme like I find pleasing, so we&amp;rsquo;ll give this a whirl!&lt;/p&gt;</description>
+			</item>
+			<item>
 				<title>Summer time</title>
-				<link>https://klaborda.me/blog/summer/</link>
+				<link>https://klaborda.me/blog/2024-05-31-summer/</link>
 				<pubDate>Fri, 31 May 2024 00:00:00 +0000</pubDate>
-				<guid>https://klaborda.me/blog/summer/</guid>
+				<guid>https://klaborda.me/blog/2024-05-31-summer/</guid>
 				<description>&lt;p&gt;It is finally starting to warm up in Utah which is great. With June approaching, my wife and I will be getting our first puppy which is exciting!&lt;/p&gt;&#xA;&lt;p&gt;Puppy aside, I am now exploring a new programming language, Clojure, which has been interesting. I do not have a strong love of the JVM (my experience with Sprint Boot has been scarring at times); however, Clojure does seem very interesting. After watching &lt;a href=&#34;https://www.youtube.com/watch?v=cPNkH-7PRTk&#34;&gt;this youtube overview video&lt;/a&gt;, I am at least committed to now learn the syntax.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>December Thoughts</title>
-				<link>https://klaborda.me/blog/welcome/</link>
+				<link>https://klaborda.me/blog/2023-12-28-welcome/</link>
 				<pubDate>Thu, 28 Dec 2023 00:00:00 +0000</pubDate>
-				<guid>https://klaborda.me/blog/welcome/</guid>
+				<guid>https://klaborda.me/blog/2023-12-28-welcome/</guid>
 				<description>&lt;p&gt;Hey all! Happy December, right! I am switching it up and moving from a React-backed website to a static generated site.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>Static website setup</title>
-				<link>https://klaborda.me/blog/static-website-setup/</link>
+				<link>https://klaborda.me/blog/2023-12-28-static-website-setup/</link>
 				<pubDate>Thu, 28 Dec 2023 00:00:00 +0000</pubDate>
-				<guid>https://klaborda.me/blog/static-website-setup/</guid>
+				<guid>https://klaborda.me/blog/2023-12-28-static-website-setup/</guid>
 				<description>&lt;p&gt;In a casual switchup, I&amp;rsquo;ve decided to set up a new static webpage. I was going to go with Hugo but&amp;hellip; I pivoted. Zola (Rust) it is!&lt;/p&gt;</description>
 			</item>
 	</channel>

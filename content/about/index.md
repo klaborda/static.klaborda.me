@@ -4,10 +4,13 @@ title = "About"
 
 Hi! My name is Kevin Laborda. I am a 38 year old full-stack developer currently based in Salt Lake City, UT. I enjoy working with a variety of technologies including the following:
 
-- React
+- Coding Agents (copilot, claude, pi)
+- LLM Models (majority of the frontier models but I use GLM-5.3-Flash at home right now)
 - Node.js
+- Golang
 - Python
 - Docker
+- Argo
 - k8s
 - MongoDB
 - PostgreSQL

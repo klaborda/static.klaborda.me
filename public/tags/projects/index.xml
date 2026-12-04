@@ -15,9 +15,9 @@
 			<atom:link href="https://klaborda.me/tags/projects/index.xml" rel="self" type="application/rss+xml" />
 			<item>
 				<title>Static website setup</title>
-				<link>https://klaborda.me/blog/static-website-setup/</link>
+				<link>https://klaborda.me/blog/2023-12-28-static-website-setup/</link>
 				<pubDate>Thu, 28 Dec 2023 00:00:00 +0000</pubDate>
-				<guid>https://klaborda.me/blog/static-website-setup/</guid>
+				<guid>https://klaborda.me/blog/2023-12-28-static-website-setup/</guid>
 				<description>&lt;p&gt;In a casual switchup, I&amp;rsquo;ve decided to set up a new static webpage. I was going to go with Hugo but&amp;hellip; I pivoted. Zola (Rust) it is!&lt;/p&gt;</description>
 			</item>
 	</channel>

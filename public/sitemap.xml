@@ -3,12 +3,21 @@
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://klaborda.me/blog/</loc>
-    <lastmod>2024-05-31T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-04T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>https://klaborda.me/tags/clojure/</loc>
-    <lastmod>2024-05-31T00:00:00+00:00</lastmod>
+    <loc>https://klaborda.me/tags/blog/</loc>
+    <lastmod>2026-12-04T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://klaborda.me/</loc>
+    <lastmod>2026-12-04T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://klaborda.me/blog/2026-12-04-hugo/</loc>
+    <lastmod>2026-12-04T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://klaborda.me/tags/</loc>
+    <lastmod>2026-12-04T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://klaborda.me/tags/clojure/</loc>
     <lastmod>2024-05-31T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://klaborda.me/tags/other/</loc>
@@ -17,13 +26,10 @@
     <loc>https://klaborda.me/tags/puppy/</loc>
     <lastmod>2024-05-31T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>https://klaborda.me/blog/summer/</loc>
+    <loc>https://klaborda.me/blog/2024-05-31-summer/</loc>
     <lastmod>2024-05-31T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>https://klaborda.me/tags/</loc>
-    <lastmod>2024-05-31T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://klaborda.me/blog/welcome/</loc>
+    <loc>https://klaborda.me/blog/2023-12-28-welcome/</loc>
     <lastmod>2023-12-28T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://klaborda.me/tags/projects/</loc>
@@ -32,7 +38,7 @@
     <loc>https://klaborda.me/tags/software/</loc>
     <lastmod>2023-12-28T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>https://klaborda.me/blog/static-website-setup/</loc>
+    <loc>https://klaborda.me/blog/2023-12-28-static-website-setup/</loc>
     <lastmod>2023-12-28T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://klaborda.me/about/</loc>

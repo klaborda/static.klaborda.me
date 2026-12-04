@@ -15,17 +15,10 @@
 			<atom:link href="https://klaborda.me/tags/other/index.xml" rel="self" type="application/rss+xml" />
 			<item>
 				<title>Summer time</title>
-				<link>https://klaborda.me/blog/summer/</link>
+				<link>https://klaborda.me/blog/2024-05-31-summer/</link>
 				<pubDate>Fri, 31 May 2024 00:00:00 +0000</pubDate>
-				<guid>https://klaborda.me/blog/summer/</guid>
+				<guid>https://klaborda.me/blog/2024-05-31-summer/</guid>
 				<description>&lt;p&gt;It is finally starting to warm up in Utah which is great. With June approaching, my wife and I will be getting our first puppy which is exciting!&lt;/p&gt;&#xA;&lt;p&gt;Puppy aside, I am now exploring a new programming language, Clojure, which has been interesting. I do not have a strong love of the JVM (my experience with Sprint Boot has been scarring at times); however, Clojure does seem very interesting. After watching &lt;a href=&#34;https://www.youtube.com/watch?v=cPNkH-7PRTk&#34;&gt;this youtube overview video&lt;/a&gt;, I am at least committed to now learn the syntax.&lt;/p&gt;</description>
-			</item>
-			<item>
-				<title>December Thoughts</title>
-				<link>https://klaborda.me/blog/welcome/</link>
-				<pubDate>Thu, 28 Dec 2023 00:00:00 +0000</pubDate>
-				<guid>https://klaborda.me/blog/welcome/</guid>
-				<description>&lt;p&gt;Hey all! Happy December, right! I am switching it up and moving from a React-backed website to a static generated site.&lt;/p&gt;</description>
 			</item>
 	</channel>
 </rss>

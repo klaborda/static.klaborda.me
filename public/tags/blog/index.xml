@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Blog on klaborda.me</title>
+		<link>https://klaborda.me/tags/blog/</link>
+		<description>Recent content in Blog on klaborda.me</description>
+		<generator>Hugo</generator>
+		<language>en-us</language>
+		
+		
+		
+		
+			<lastBuildDate>Fri, 04 Dec 2026 00:00:00 +0000</lastBuildDate>
+		
+			<atom:link href="https://klaborda.me/tags/blog/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Moving to Hugo</title>
+				<link>https://klaborda.me/blog/2026-12-04-hugo/</link>
+				<pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+				<guid>https://klaborda.me/blog/2026-12-04-hugo/</guid>
+				<description>&lt;p&gt;I got some motivation to switch up this site a bit after working on some Macbook changes where I moved to Fedora (post will be coming soon)!&lt;/p&gt;&#xA;&lt;p&gt;So&amp;hellip; we&amp;rsquo;re now using Hugo.  I found a new theme like I find pleasing, so we&amp;rsquo;ll give this a whirl!&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>December Thoughts</title>
+				<link>https://klaborda.me/blog/2023-12-28-welcome/</link>
+				<pubDate>Thu, 28 Dec 2023 00:00:00 +0000</pubDate>
+				<guid>https://klaborda.me/blog/2023-12-28-welcome/</guid>
+				<description>&lt;p&gt;Hey all! Happy December, right! I am switching it up and moving from a React-backed website to a static generated site.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>
