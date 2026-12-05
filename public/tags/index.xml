@@ -10,9 +10,23 @@
 		
 		
 		
-			<lastBuildDate>Fri, 04 Dec 2026 00:00:00 +0000</lastBuildDate>
+			<lastBuildDate>Sat, 05 Dec 2026 00:00:00 +0000</lastBuildDate>
 		
 			<atom:link href="https://klaborda.me/tags/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Homelab</title>
+				<link>https://klaborda.me/tags/homelab/</link>
+				<pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
+				<guid>https://klaborda.me/tags/homelab/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Linux</title>
+				<link>https://klaborda.me/tags/linux/</link>
+				<pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
+				<guid>https://klaborda.me/tags/linux/</guid>
+				<description></description>
+			</item>
 			<item>
 				<title>Blog</title>
 				<link>https://klaborda.me/tags/blog/</link>

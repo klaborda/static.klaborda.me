@@ -6,7 +6,29 @@
   
   <link href="https://klaborda.me/" rel="alternate" type="text/html"/>
   <id>https://klaborda.me/</id>
-  <updated>2026-12-04T14:05:49-07:00</updated>
+  <updated>2026-12-05T11:08:54-07:00</updated>
+  
+  <entry>
+    <title>Making moves on the Homelab</title>
+    <link href="https://klaborda.me/blog/2026-12-05-homelab/"/>
+    <id>https://klaborda.me/blog/2026-12-05-homelab/</id>
+    <updated>2026-12-05T00:00:00Z</updated>
+    
+    <category term="homelab"/>
+    
+    <category term="linux"/>
+    
+    <content type="html">&lt;p&gt;So I&amp;rsquo;ve finally done it&amp;hellip; I&amp;rsquo;ve made a bunch of progress with my Homelab in the past month or so.&lt;/p&gt;
+&lt;p&gt;Previously, I was heavily relying on a Proxmox server of mine, but I was mostly using it for my *arr stack.  As of late, I&amp;rsquo;ve realized that I wanted to finally delve into auth a bit more and DNS (the horror)!&lt;/p&gt;
+&lt;h2 id=&#34;idp-journey&#34;&gt;IDP Journey&lt;/h2&gt;
+&lt;p&gt;I am now running &lt;strong&gt;lldap&lt;/strong&gt;, &lt;strong&gt;Pocket ID&lt;/strong&gt;, and &lt;strong&gt;tinyauth&lt;/strong&gt; under Docker Compose and it&amp;rsquo;s been very slick.  I&amp;rsquo;ve updated my seerr to leverage the &lt;a href=&#34;https://github.com/seerr-team/seerr/pull/2715&#34;&gt;preview oidc image&lt;/a&gt; and it&amp;rsquo;s been a breeze to setup with PocketId.  I&amp;rsquo;ve also updated Jellyfin to use the &lt;a href=&#34;https://github.com/jellyfin/jellyfin-plugin-ldapauth&#34;&gt;LDAP Plugin&lt;/a&gt; which went pretty smoothly!&lt;/p&gt;
+&lt;p&gt;Consolidated logins are pretty great!&lt;/p&gt;
+&lt;h2 id=&#34;dns&#34;&gt;DNS&lt;/h2&gt;
+&lt;p&gt;I&amp;rsquo;ve setup two pihole instances (on different machines for redundancy) and then I&amp;rsquo;ve setup &lt;a href=&#34;https://github.com/lovelaze/nebula-sync&#34;&gt;nebula-sync&lt;/a&gt; to make sure the instances are synced.  So far, it&amp;rsquo;s been working very smooth, so I&amp;rsquo;m happy about that.&lt;/p&gt;
+&lt;h2 id=&#34;whats-next&#34;&gt;What&amp;rsquo;s Next&lt;/h2&gt;
+&lt;p&gt;I think I&amp;rsquo;ll be exploring my network setup a bit more.  I need to be leveraging VLANs more on my home network, so I think that might be a future project for me.&lt;/p&gt;
+</content>
+  </entry>
   
   <entry>
     <title>Moving to Hugo</title>

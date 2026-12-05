@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Homelab on klaborda.me</title>
+		<link>https://klaborda.me/tags/homelab/</link>
+		<description>Recent content in Homelab on klaborda.me</description>
+		<generator>Hugo</generator>
+		<language>en-us</language>
+		
+		
+		
+		
+			<lastBuildDate>Sat, 05 Dec 2026 00:00:00 +0000</lastBuildDate>
+		
+			<atom:link href="https://klaborda.me/tags/homelab/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Making moves on the Homelab</title>
+				<link>https://klaborda.me/blog/2026-12-05-homelab/</link>
+				<pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
+				<guid>https://klaborda.me/blog/2026-12-05-homelab/</guid>
+				<description>&lt;p&gt;So I&amp;rsquo;ve finally done it&amp;hellip; I&amp;rsquo;ve made a bunch of progress with my Homelab in the past month or so.&lt;/p&gt;&#xA;&lt;p&gt;Previously, I was heavily relying on a Proxmox server of mine, but I was mostly using it for my *arr stack.  As of late, I&amp;rsquo;ve realized that I wanted to finally delve into auth a bit more and DNS (the horror)!&lt;/p&gt;&#xA;&lt;h2 id=&#34;idp-journey&#34;&gt;IDP Journey&lt;/h2&gt;&#xA;&lt;p&gt;I am now running &lt;strong&gt;lldap&lt;/strong&gt;, &lt;strong&gt;Pocket ID&lt;/strong&gt;, and &lt;strong&gt;tinyauth&lt;/strong&gt; under Docker Compose and it&amp;rsquo;s been very slick.  I&amp;rsquo;ve updated my seerr to leverage the &lt;a href=&#34;https://github.com/seerr-team/seerr/pull/2715&#34;&gt;preview oidc image&lt;/a&gt; and it&amp;rsquo;s been a breeze to setup with PocketId.  I&amp;rsquo;ve also updated Jellyfin to use the &lt;a href=&#34;https://github.com/jellyfin/jellyfin-plugin-ldapauth&#34;&gt;LDAP Plugin&lt;/a&gt; which went pretty smoothly!&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>
