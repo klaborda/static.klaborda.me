@@ -6,7 +6,7 @@
   
   <link href="https://klaborda.me/" rel="alternate" type="text/html"/>
   <id>https://klaborda.me/</id>
-  <updated>2026-12-05T11:08:54-07:00</updated>
+  <updated>2026-12-05T11:10:21-07:00</updated>
   
   <entry>
     <title>Making moves on the Homelab</title>
@@ -40,6 +40,7 @@
     
     <content type="html">&lt;p&gt;I got some motivation to switch up this site a bit after working on some Macbook changes where I moved to Fedora (post will be coming soon)!&lt;/p&gt;
 &lt;p&gt;So&amp;hellip; we&amp;rsquo;re now using Hugo.  I found a new theme like I find pleasing, so we&amp;rsquo;ll give this a whirl!&lt;/p&gt;
+&lt;p&gt;For the website source, refer to &lt;a href=&#34;https://github.com/klaborda/static.klaborda.me/&#34;&gt;this repo&lt;/a&gt;.&lt;/p&gt;
 </content>
   </entry>
   
